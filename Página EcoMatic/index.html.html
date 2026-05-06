@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EcoMatic</title>
+
+<style>
+body{
+font-family: "Bodoni MT", serif;
+margin:0;
+background:#FFF9E9;
+}
+
+header{
+background:#778570;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+nav{
+background:#65725F;
+padding:10px;
+text-align:center;
+}
+
+nav button{
+background:none;
+border:none;
+color:white;
+padding:12px 20px;
+cursor:pointer;
+font-size:16px;
+}
+
+nav button:hover{
+background:#778570;
+border-radius:5px;
+}
+
+.seccion{
+display:none;
+padding:20px;
+margin:20px;
+}
+
+.activa{
+display:block;
+}
+
+/* CUADROS */
+.cuadro{
+background:white;
+padding:18px;
+margin-bottom:18px;
+border-radius:12px;
+box-shadow:0px 0px 10px rgba(0,0,0,0.1);
+}
+
+.cuadro h2{
+margin-top:0;
+color:#65725F;
+}
+
+img{
+width:250px;
+margin:10px;
+border-radius:10px;
+box-shadow:0px 0px 8px rgba(0,0,0,0.15);
+}
+
+.galeria{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+}
+</style>
+
+<script>
+function mostrar(seccion){
+document.querySelectorAll('.seccion').forEach(div =>{
+div.classList.remove('activa');
+});
+document.getElementById(seccion).classList.add('activa');
+}
+</script>
+
+</head>
+
+<body>
+
+<header>
+<h1>EcoMatic</h1>
+<p>Detecta, separa y salva el futuro.</p>
+</header>
+
+
+<nav>
+<button onclick="mostrar('Inicio')">Inicio</button>
+<button onclick="mostrar('Reporte')">Reporte</button>
+<button onclick="mostrar('Imágenes')">Imágenes</button>
+</nav>
+
+
+<div id="Inicio" class="seccion activa">
+
+<div class="cuadro">
+<h2> ¿Quiénes somos? </h2>
+
+<div align="center">
+<img src="Imágenes/Ecomatic13.jpg" style="width:20%;">
+</div>
+
+<p>
+EcoMatic es una máquina automatizada con sensores capaces de detectar los desechos que se desean clasificar para reducir la contaminación, los desechos que separa son papel, plático, metal, etc.
+</p>
+
+<p>
+Los integrantes del proyecto EcoMatic están conformados por alumnos de tercer año de secundaria, quienes cursan sus estudios en Centro Educacional La Caridad Esqueda, ubicado en el estado de Sonora. El equipo se caracteriza por su interés en la innovación tecnológica y la búsqueda de soluciones que contribuyan al cuidado del medio ambiente. A través de este proyecto, los estudiantes aplican conocimientos de electrónica, programación y automatización para desarrollar una propuesta que promueva la correcta separación de residuos y fomente prácticas sustentables dentro de su comunidad educativa.
+</p>
+</div>
+
+<div class="cuadro">
+<h2> Adalberto Sánchez Duarte </h2>
+<p>
+<i>"Tengo 15 años y me interesa desarrollarme tanto en lo artístico como en lo académico. Me gusta tocar el violín porque me ayuda a concentrarme y expresar emociones, y también disfruto pintar, ya que me permite ser creativo. Mi experiencia en Infomatrix ha sido muy buena, ya que he aprendido sobre mecatrónica y he podido entender mejor cómo se aplican estos conocimientos en proyectos reales; además, me ha permitido trabajar en equipo, mejorar mis ideas y motivarme a seguir aprendiendo, mientras conozco nuevas personas y descubro más oportunidades para mi futuro."</i>
+</p>
+</div>
+
+<div class="cuadro">
+<h2> María Renée Fonseca Leal </h2>
+<p>
+<i>"Tengo 14 años, mis intereses en mi vida  es cuidar, ayudar a mis mascotas y a los animales de la calle haciendo que de grande quiera estudiar medicina veterinaria, y mi experiencia en infomatrix ha hecho que me interese y aprenda sobre temas que ayudarán a mi futuro y a mis conocimientos, para mí EcoMatic se ha vuelto una herramienta la cual debería de ser implementada en cualquier lugar ya que nos ayudará a reciclar correctamente mejorando el medio ambiente porque es una máquina que mezcla el conocimiento macatrónico y tecnológico junto con lo ecológico, este proyecto nos abrirá muchas puertas en un futuro a demás de coincidir con personas que se interesan en nuestro proyecto y comparten sus conocimientos con nosotros, aparte estoy muy agaradecida de poder trabajar en equipo y aprender junto con mis compañeros."</i>
+</p>
+</div>
+
+<div class="cuadro">
+<h2> Miranda Valencia Salas </h2>
+<p>
+<i>"Tengo 14 años y una de mis mayores pasiones es la música; actualmente toco el cello, instrumento que me ha permitido desarrollar disciplina, constancia y sensibilidad artística. Además de mi interés por la música, también me motiva participar en proyectos que generen un impacto positivo en el entorno. Mi experiencia en Infomatrix ha sido muy enriquecedora, ya que me ha brindado la oportunidad de aprender cosas nuevas, mejorar mis habilidades y trabajar en equipo para resolver problemas reales. A través del proyecto EcoMatic, busco seguir creciendo académica y personalmente, al mismo tiempo que contribuyo a crear conciencia ambiental y aportar una solución que ayude a mejorar el cuidado del medio ambiente."</i>
+</p>
+</div>
+
+</div>
+
+<div id="Reporte" class="seccion">
+
+<div class="cuadro">
+<h2>Resumen</h2>
+<p>
+La inadecuada separación de residuos dificulta el reciclaje y aumenta la contaminación. Para solucionarlo, se propone una máquina automatizada que clasifica residuos usando una placa Arduino Uno y sensores para identificar metal, vidrio, papel y plástico. El sistema procesa la información y, mediante servomotores, dirige cada material a su contenedor correspondiente. Las pruebas mostraron buena precisión en metales y vidrio, aunque hubo ligeras variaciones entre papel y plástico. El proyecto demuestra que la automatización puede mejorar la clasificación de residuos, promover el reciclaje y fomentar prácticas sostenibles.
+</p>
+</div>
+
+<div class="cuadro">
+<h2>Introducción</h2>
+<p>
+El aumento de residuos y su manejo inadecuado dificultan el reciclaje y elevan la contaminación, especialmente por la mala separación en la fuente y la falta de herramientas tecnológicas. Como solución, se propone desarrollar una máquina automatizada que optimice la clasificación de residuos usando electrónica, programación y automatización. El proyecto busca mejorar la gestión de desechos y fomentar la educación ambiental y prácticas sustentables.
+</p>
+</div>
+
+<div class="cuadro">
+<h2>Justificación</h2>
+<p> 
+La deficiente separación de residuos reciclables provoca contaminación y pérdida de materiales, estimada entre el 30 % y 40 % por mala clasificación. Como solución, se propone una máquina automatizada que utilice sensores, microcontroladores y actuadores para separar vidrio, plástico, metal y papel con mayor precisión. Este sistema reduce la intervención manual, mejora el reciclaje y promueve la educación ambiental y prácticas sustentables, especialmente en espacios educativos y públicos.
+</p>
+</div>
+
+<div class="cuadro">
+<h2>Problema</h2>
+<p>
+La incorrecta separación de residuos reciclables en espacios educativos y públicos reduce la eficiencia del reciclaje, aumenta la contaminación y limita el aprovechamiento de materiales. Por ello, se plantea evaluar si una máquina automatizada de clasificación puede mejorar la precisión en la separación y contribuir a reducir el impacto ambiental.
+</p>
+</div>
+
+<div class="cuadro">
+<h2>Hipótesis</h2>
+<p>
+Una máquina automatizada con sensores y Arduino Uno mejora la precisión en la separación de vidrio, plástico, metal y papel, reduce la contaminación cruzada y favorece un reciclaje más eficiente en espacios educativos y públicos.
+</p>
+</div>
+
+<div class="cuadro">
+<h2>Objetivo</h2>
+<p>
+Diseñar e implementar una máquina automatizada con Arduino Uno y sensores para identificar y clasificar vidrio, plástico, metal y papel. El sistema integra actuadores para dirigir los residuos automáticamente, evalúa la eficiencia de la separación y analiza su impacto ambiental y educativo.
+</p>
+</div>
+
+<div class="cuadro">
+<h2>Contexto Teórico</h2>
+<p>
+La gestión de residuos es un reto ambiental creciente, ya que la mala separación aumenta la contaminación y la presión sobre rellenos sanitarios. Desde la economía circular, clasificar correctamente permite reutilizar materiales y reducir el consumo de recursos. Estudios recientes muestran que sistemas automatizados con sensores y Arduino mejoran la precisión, superan el 90 % de eficiencia y reducen errores humanos, especialmente en espacios educativos y públicos. Además, el uso de hardware abierto facilita prototipos accesibles que promueven la sostenibilidad, el aprendizaje tecnológico y la conciencia ambiental.
+</p>
+</div>
+
+<div class="cuadro">
+<h2>Metodología Experimental</h2>
+<p>
+La investigación tuvo un enfoque cuantitativo con diseño experimental, evaluando un prototipo automatizado de clasificación de residuos y comparándolo con la separación manual. Se midieron la precisión, el tiempo y la reducción de errores, controlando variables como tipo de residuos y condiciones ambientales. El sistema, compuesto por Arduino Uno, sensores y actuadores, fue ensamblado y probado con muestras controladas, registrando resultados en varias sesiones para asegurar confiabilidad.
+</p>
+</div>
+
+<div class="cuadro">
+<h2>Resultados</h2>
+<p>
+El prototipo automatizado fue evaluado con 80 residuos y alcanzó una precisión del 90 %, con mejores resultados en metal y menor desempeño en papel. El tiempo promedio de clasificación fue de 3 segundos por residuo, mostrando un funcionamiento estable y más eficiente que la separación manual. Se estimó que podría separar correctamente alrededor de 7.2 kg diarios (más de 2.5 toneladas anuales), reduciendo residuos en rellenos sanitarios y fomentando la gestión sustentable y la educación ambiental.
+</p>
+</div>
+
+<div class="cuadro">
+<h2>Análisis y Discusiones</h2>
+<p>
+Los resultados demuestran que los sistemas automatizados son viables para mejorar la separación de residuos reciclables. La menor precisión en papel se debe a variaciones del material, pero el desempeño general respalda la hipótesis y coincide con estudios recientes.
+</p>
+</div>
+
+<div class="cuadro">
+<h2>Trabajo a Futuro</h2>
+<p>
+Se propone mejorar el sistema con sensores más especializados, optimizar el algoritmo, ampliar las pruebas y evaluarlo en condiciones reales, además de incorporar monitoreo en tiempo real mediante sistemas inteligentes.
+</p>
+</div>
+
+<div class="cuadro">
+<h2>Conclusión</h2>
+<p>
+El estudio demuestra que automatizar la clasificación de residuos con tecnologías accesibles es una alternativa viable para mejorar la gestión ambiental. El prototipo facilita la separación eficiente, promueve el reciclaje y fortalece la educación ambiental, mostrando potencial para una gestión sustentable pese a ser experimental.
+</p>
+</div>
+
+<div class="cuadro">
+<h2>Bibliografías</h2>
+<p>
+<ul>
+<li> Ginting, G., & Apnena, R. (2024). Smart waste management and recycling based on IoT using machine learning algorithm. Journal of Applied Intelligent System. </li>
+<li> Instituto Nacional de Ecología y Cambio Climático. (2020). Gestión integral de residuos sólidos en México.INECC. </li>
+<li> Mano, B., et al. (2025). An automated waste separator for biodegradable and non-biodegradable materials using Arduino. Journal of Scientific Research and Reports. </li>
+<li> Secretaría de Educación Pública.(2019). Educación ambiental para la sustentabilidad. SEP. </li>
+<li> Secretaría de Medio Ambiente y Recursos Naturales. (2017). Clasificación, reciclaje y valorización de los residuos sólidos urbanos. Gobierno de México.</li>
+<li> UNESCO. (2021). Educación para el desarrollo sostenible: hoja de ruta. UNESCO. </li>
+</ul>
+</p>
+</div>
+
+</div>
+
+<div id="Imágenes" class="seccion">
+
+<div class="cuadro">
+
+<div align="center">
+<img src="Imágenes/Ecomatic1.jpg" style="width:40%;">
+</div>
+
+<div class="Imágenes">
+<img src="Imágenes/Ecomatic2.jpg">
+<img src="Imágenes/Ecomatic3.jpg">
+<img src="Imágenes/Ecomatic4.jpg">
+<img src="Imágenes/Ecomatic5.jpg">
+</div>
+
+<div class="Imágenes">
+<img src="Imágenes/Ecomatic6.jpg">
+<img src="Imágenes/Ecomatic7.jpg">
+<img src="Imágenes/Ecomatic8.jpg">
+<img src="Imágenes/Ecomatic9.jpg">
+</div>
+
+<div class="Imágenes">
+<img src="Imágenes/Ecomatic10.jpg">
+<img src="Imágenes/Ecomatic11.jpg">
+<img src="Imágenes/Ecomatic12.jpg">
+<img src="Imágenes/Ecomatic13.jpg">
+</div>
+
+<div class="Imágenes">
+<img src="Imágenes/Ecomatic14.jpg">
+<img src="Imágenes/Ecomatic15.jpg">
+<img src="Imágenes/Ecomatic16.jpg">
+<img src="Imágenes/Ecomatic17.jpg">
+</div>
+
+<div class="Imágenes">
+<img src="Imágenes/Ecomatic18.jpg">
+<img src="Imágenes/Ecomatic19.jpg">
+<img src="Imágenes/Ecomatic20.jpg">
+<img src="Imágenes/Ecomatic21.jpg">
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
